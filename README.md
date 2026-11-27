@@ -73,4 +73,4 @@ Apache License 2.0 © 2026 ISHIKAWA, Natsuki（[LICENSE](LICENSE)）
 
 独自のマニュアル・解説記事は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)、名称・ロゴは All Rights Reserved とします。第三者の著作物には各ライセンスが適用されます。開発元は [NOTICE](NOTICE) を参照してください。
 
-同梱の node-qrcode は MIT License です。
+同梱の node-qrcode は MIT License です（[ライセンス原文](THIRD_PARTY_LICENSES/node-qrcode-MIT.txt)）。版は同梱化前の CDN 参照から 1.4.4 と確認しました。同梱依存関係と配布ファイルの照合は別途確認します。

@@ -9,3 +9,6 @@ License scope:
 - Original manuals and explanatory articles: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 - Project names and logos: All Rights Reserved; no trademark permission is granted.
 - Third-party materials remain subject to their respective licenses and notices.
+
+Third-party attribution:
+- node-qrcode (qrcode.min.js), version 1.4.4 indicated by the original CDN reference at commit d831121298fe3761dc98d5a3e5801b87932e5d7f. Copyright (c) 2012 Ryan Day. MIT License: THIRD_PARTY_LICENSES/node-qrcode-MIT.txt. Source: https://github.com/soldair/node-qrcode/tree/v1.4.4. Bundled dependency inventory and byte-for-byte origin still require verification.
