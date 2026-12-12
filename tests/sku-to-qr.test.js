@@ -7,7 +7,13 @@ const QRCode = require('../qrcode.min.js');
 function generate(input) {
   const el = (extra = {}) => ({ textContent: '', innerHTML: '', style: {}, appendChild() {}, ...extra });
   const els = {
-    skuInput: { value: input },
+    skuInput: {
+      value: input,
+      attributes: new Map(),
+      setAttribute(name, value) { this.attributes.set(name, value); },
+      removeAttribute(name) { this.attributes.delete(name); },
+      focus() { this.focused = true; },
+    },
     errorMsg: el(),
     'qrcode-container': el(),
     urlDisplay: el(),
@@ -37,6 +43,8 @@ test('4 桁の数字以外はエラーにして生成しない', () => {
     const { calls, els } = generate(bad);
     assert.equal(calls.length, 0, bad);
     assert.match(els.errorMsg.textContent, /4桁の数字/);
+    assert.equal(els.skuInput.attributes.get('aria-invalid'), 'true');
+    assert.equal(els.skuInput.focused, true);
   }
 });
 
